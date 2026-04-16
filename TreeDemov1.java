@@ -109,10 +109,17 @@ class Node{
 	   a method to find the node in the tree
 	   with a smallest key
 	   */
-	   public int getMin(Node root){
-         //implement in here
-	      
-	   }
+	   public int getMin(Node root) {
+		   if (root == null) {
+		      throw new IllegalArgumentException("Tree is empty.");
+		   }
+
+		   Node current = root;
+		   while (current.left != null) {
+		      current = current.left;
+		   }
+		   return current.value;
+		}
 	  
 	  
 	  
