@@ -68,9 +68,12 @@ class Node{
 	   /*
 	   in-order traversal
 	   */
-	   public void inOrderTraversal(Node root){
-	      //implement in here
-	   }
+	   public void inOrderTraversal(Node root) {
+		   if (root == null) return;
+		   inOrderTraversal(root.left);
+		   System.out.print(root.value + " ");
+		   inOrderTraversal(root.right);
+		}
 	   
 	   
 	   
