@@ -127,10 +127,17 @@ class Node{
 	   a method to find the node in the tree
 	   with a largest key
 	   */
-	   public int getMax(Node root){
-         //implement in here
-	   }
-	   
+	   public int getMax(Node root) {
+		   if (root == null) {
+		      throw new IllegalArgumentException("Tree is empty.");
+		   }
+
+		   Node current = root;
+		   while (current.right != null) {
+		      current = current.right;
+		   }
+		   return current.value;
+		}
 	   
 	   
 	   /*
